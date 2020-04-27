@@ -1,0 +1,1 @@
+UI kit used in the project seems to be [Atlaskit](https://atlaskit.atlassian.com/). Learn and understand how to modify colors/fonts/skin of the app.
